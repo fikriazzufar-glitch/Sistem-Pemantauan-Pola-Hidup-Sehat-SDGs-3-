@@ -57,5 +57,6 @@ TugasAkhir_SDGs3_Modular/
 |3.| Fabianly Dimarziola      | 261712082 |
 |4.| Khayara Sifa             | 261712084 |
 |5.| Iren Agita Br. Barus     | 261712088 |
+|6.| Muhammad Fauzan Al Hafizh| 261712081 |
 
 | Mata Kuliah | Dasar-dasar Pemrograman |
