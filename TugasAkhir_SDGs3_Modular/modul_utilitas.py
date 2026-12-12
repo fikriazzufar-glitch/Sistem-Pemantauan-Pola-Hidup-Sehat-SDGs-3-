@@ -25,17 +25,22 @@ def cetak_header(judul):
     cetak_garis("=")
     print()
 
-def input_angka_positif(pesan, tipe=float):
+def input_angka_positif(pesan, tipe=float, izinkan_nol=False):
     """
-    Validasi input angka positif dengan error handling (try-except).
-    Mencegah program crash jika pengguna memasukkan selain angka.
+    Validasi input angka positif (atau non-negatif jika izinkan_nol=True)
+    dengan error handling (try-except) agar program tidak crash.
     """
     while True:
         try:
             nilai = tipe(input(pesan))
-            if nilai <= 0:
-                print("[!] Nilai harus lebih dari 0. Coba lagi.")
-                continue
+            if izinkan_nol:
+                if nilai < 0:
+                    print("[!] Nilai tidak boleh negatif. Coba lagi.")
+                    continue
+            else:
+                if nilai <= 0:
+                    print("[!] Nilai harus lebih dari 0. Coba lagi.")
+                    continue
             return nilai
         except ValueError:
             print("[!] Input harus berupa angka. Silakan ulangi.")
