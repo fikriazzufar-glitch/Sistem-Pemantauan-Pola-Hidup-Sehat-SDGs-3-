@@ -22,7 +22,7 @@ Aplikasi ini berjalan di terminal (CLI) dan menyediakan fitur lengkap mulai dari
 
 6. **Reset / Hapus Data Aplikasi** - Untuk menghapus seluruh data yang sudah disimpan sebelumnya
 
-## 📂 Struktur Modul & Pembagian Peran
+## Struktur Modul & Pembagian Peran
 
 Di dalam folder `TugasAkhir_SDGs3_Modular`, program dipecah menjadi:
 
@@ -36,7 +36,7 @@ TugasAkhir_SDGs3_Modular/
 ├── data_kesehatan.json   -> Berkas basis data lokal persisten (dibuat otomatis)
 └── README.md             -> Dokumentasi proyek & panduan tata cara pengguna
 
-## 🚀 Cara Menjalankan Program
+## Cara Menjalankan Program
 
 ### Langkah-langkah:
 1. Buka Terminal atau Command Prompt (PowerShell / CMD).
