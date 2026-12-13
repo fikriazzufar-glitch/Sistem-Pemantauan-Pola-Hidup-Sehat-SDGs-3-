@@ -39,7 +39,7 @@ def menu_profil(data):
         cetak_garis("-")
         print(f"Nilai IMT / BMI     : {bmi}")
         print(f"Kategori Status     : {kategori}")
-        print(f"Target Kebutuhan Air: {target_air} ml / hari")
+        print(f"Target Air Harian   : {target_air} ml / hari")
         print(f"Anjuran SDGs 3      : {anjuran}")
         cetak_garis("-")
         
